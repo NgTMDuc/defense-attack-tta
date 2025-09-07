@@ -1,0 +1,6 @@
+.env
+*.pdf
+outputs/
+wandb/
+ckpt/
+delete.py
